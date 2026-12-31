@@ -17,6 +17,7 @@ This repository grows during the semester as new weeks and homework are added.
 | `week3-differential-equations/` | Solving differential equations with Integrator blocks, with the RC circuit both as an ODE and as a Simscape circuit |
 | `week4-ac-power-measurement/` | Series RLC branches on an AC source with Specialized Power Systems power and RMS measurement |
 | `homework1-solar-home-ems/` | Homework 1, solar home energy management with battery SOC (see below) |
+| `term-project-hybrid-microgrid/` | Group term project, PV, wind and battery on a 700 V DC bus with a grid-tied dq-controlled inverter (see below) |
 
 ## Week 1: RC Circuit
 
@@ -76,9 +77,21 @@ surplus is exported. Once SOC reaches 100 %, the whole surplus goes to the grid.
 
 ![SOC and grid during the peak](homework1-solar-home-ems/images/part6_peak_18_21.png)
 
+## Term Project: Grid-Connected Hybrid Microgrid
+
+A 4.3 kW PV array, a 5 kW wind turbine and a 10 kWh battery share a 700 V DC
+bus, and a 10 kVA inverter with dq current control feeds a 400 V, 50 Hz grid.
+All converters are switched. The battery covers the gap between the sources
+and a 5 kW grid set point, so the grid receives about 4.9 kW while the sources
+swing between 4.6 and 9.4 kW, with the DC bus held between 685 and 705 V and a
+grid current THD of about 1.5 %. The design, results and a 24 hour SOC study
+are written up in the [project README](term-project-hybrid-microgrid/README.md).
+
+![Hybrid microgrid results](term-project-hybrid-microgrid/images/system_results.png)
+
 ## Notes
 
-- Most models are saved in R2026a, while `week4-ac-power-measurement` is saved in R2025b.
+- Most models are saved in R2026a, while `week4-ac-power-measurement` is saved in R2025b and the term project in R2025a.
 - `week2-ac-power/ac_power_signals.m` creates the `x` signal the model reads with From Workspace, so run it before the model.
 - The course handouts are not included here.
 
